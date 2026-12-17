@@ -9,11 +9,6 @@
     name: homebrew
   tags: homebrew
 
-# - name: Run zsh role to configure zsh
-#   ansible.builtin.include_role:
-#     name: zsh
-#   tags: zsh
-
 - name: Run bash role to configure bash
   ansible.builtin.include_role:
     name: bash
@@ -27,11 +22,6 @@
   ansible.builtin.include_role:
     name: macos
   tags: macos
-
-- name: Run tmux role to configure tmux
-  ansible.builtin.include_role:
-    name: tmux
-  tags: tmux
 
 - name: Run neomutt role to configure neomutt and mbsync
   ansible.builtin.include_role:

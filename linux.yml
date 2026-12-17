@@ -24,8 +24,3 @@
   ansible.builtin.include_role:
     name: homebrew
   tags: homebrew
-
-- name: Run tmux role to configure tmux
-  ansible.builtin.include_role:
-    name: tmux
-  tags: tmux
